@@ -103,11 +103,11 @@ under the session base key, and the MIC.
 ## Using it
 
 ```goose
-import ntlm from "SorinS/ntlmgoose@v0.9.4";
-import entropy from "SorinS/entropygoose@v0.9.4";   // ntlm needs it; the root declares it
-import bignum from "SorinS/bigmongoose@v0.9.4";
-import asn1 from "SorinS/asn1goose@v0.9.4";
-import x509 from "SorinS/x509goose@v0.9.4";
+import ntlm from "SorinS/ntlmgoose@v0.9.5";
+import entropy from "SorinS/entropygoose@v0.9.5";   // ntlm needs it; the root declares it
+import bignum from "SorinS/bigmongoose@v0.9.5";
+import asn1 from "SorinS/asn1goose@v0.9.5";
+import x509 from "SorinS/x509goose@v0.9.5";
 import ntlm.messages;
 import ntlm.session;
 import ntlm.client;
