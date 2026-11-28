@@ -10,10 +10,10 @@
 
 import std;
 import ntlm from "..";
-import entropy from "SorinS/entropygoose@v0.9.1";
-import bignum from "SorinS/bigmongoose@v0.9.1";
-import asn1 from "SorinS/asn1goose@v0.9.1";
-import x509 from "SorinS/x509goose@v0.9.1";
+import entropy from "SorinS/entropygoose@v0.9.4";
+import bignum from "SorinS/bigmongoose@v0.9.4";
+import asn1 from "SorinS/asn1goose@v0.9.4";
+import x509 from "SorinS/x509goose@v0.9.4";
 import ntlm.crypto;
 import ntlm.messages;
 import ntlm.session;
