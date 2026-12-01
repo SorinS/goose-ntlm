@@ -6,7 +6,7 @@
 import std;
 import os;
 import ntlm from "..";
-import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.8";
 import ntlm.messages;
 import ntlm.ntlm_crypto;
 import ntlm.http;

@@ -37,7 +37,7 @@
 namespace ntlm;
 
 import std;
-import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto from "SorinS/goose-crypto@v0.9.8";
 import crypto.bignum;
 import crypto.bignum.md4;
 import crypto.bignum.md5;

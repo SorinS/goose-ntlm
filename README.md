@@ -104,7 +104,7 @@ under the session base key, and the MIC.
 
 ```goose
 import ntlm from "SorinS/ntlmgoose@v0.9.6";
-import crypto from "SorinS/goose-crypto@v0.9.6";   // ntlm needs it; the root declares it
+import crypto from "SorinS/goose-crypto@v0.9.8";   // ntlm needs it; the root declares it
 import ntlm.messages;
 import ntlm.session;
 import ntlm.client;
