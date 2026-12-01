@@ -1,4 +1,4 @@
-// ntlm.crypto: NTLMv2's computations ([MS-NLMP] §3.3.2, §3.4.4, §3.4.5):
+// ntlm.ntlm_crypto: NTLMv2's computations ([MS-NLMP] §3.3.2, §3.4.4, §3.4.5):
 // NTOWFv2, the NTLMv2_CLIENT_CHALLENGE blob, NTProofStr, LMv2, the session
 // base key, the MIC, the keys of session security, and the MD5 of
 // gss_channel_bindings_struct.
@@ -8,11 +8,11 @@
 namespace ntlm;
 
 import std;
-import bignum;
-import bignum.md4;
-import bignum.md5;
-import bignum.hmac;
-import bignum.rc4;
+import crypto.bignum;
+import crypto.bignum.md4;
+import crypto.bignum.md5;
+import crypto.bignum.hmac;
+import crypto.bignum.rc4;
 
 fn hmac_md5(key: const u8[:], msg: const u8[:]) -> u8[16] {
     let h = bignum::hmac(128, key, msg);

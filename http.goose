@@ -15,10 +15,10 @@ namespace ntlm;
 
 import std;
 import base64;
-import asn1;
-import x509;
-import bignum;
-import bignum.hmac;
+import crypto.asn1;
+import crypto.x509;
+import crypto.bignum;
+import crypto.bignum.hmac;
 
 let SCHEME_NONE:      i64 = 0;
 let SCHEME_NTLM:      i64 = 1;

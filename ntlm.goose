@@ -3,7 +3,7 @@
 // AUTHENTICATE, VERSION) and their flags (ntlm/messages.goose); NTOWFv2,
 // the NTLMv2 response and its session key, KEY_EXCH, the MIC over the
 // three messages, channel bindings and the target name
-// (ntlm/crypto.goose); an initiator (ntlm/client.goose) and an acceptor
+// (ntlm/ntlm_crypto.goose); an initiator (ntlm/client.goose) and an acceptor
 // that finds the user's NT hash through a block (ntlm/server.goose);
 // session security with extended session security: signing and sealing
 // with HMAC-MD5 and RC4 and sequence numbers, as GSS wrap, unwrap and MIC
@@ -37,14 +37,13 @@
 namespace ntlm;
 
 import std;
-import bignum from "SorinS/bigmongoose@v0.9.5";
-import asn1 from "SorinS/asn1goose@v0.9.5";
-import x509 from "SorinS/x509goose@v0.9.5";
-import bignum.md4;
-import bignum.md5;
-import bignum.hmac;
-import bignum.rc4;
-import bignum.ct;
+import crypto from "SorinS/goose-crypto@v0.9.6";
+import crypto.bignum;
+import crypto.bignum.md4;
+import crypto.bignum.md5;
+import crypto.bignum.hmac;
+import crypto.bignum.rc4;
+import crypto.bignum.ct;
 
 // --- Negotiate flags (§2.2.2.5) ---------------------------------------------------
 

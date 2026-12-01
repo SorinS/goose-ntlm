@@ -16,9 +16,9 @@
 namespace ntlm;
 
 import std;
-import bignum;
-import bignum.hmac;
-import bignum.rc4;
+import crypto.bignum;
+import crypto.bignum.hmac;
+import crypto.bignum.rc4;
 
 struct Session {
     flags:        u32,          // the negotiated flags
